@@ -48,7 +48,7 @@ const socialLinks = [
   },
   {
     label: 'Facebook',
-    href: 'https://www.facebook.com/InmobiliariasMMIV',
+    href: 'https://www.facebook.com/SolucionesInmobiliariasMMIV',
     svg: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.7 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.7-1.6H17V3.8c-.4-.1-1.3-.2-2.3-.2-2.3 0-3.9 1.4-3.9 4.1V10H8.2v3h2.6v8h2.9z" fill="currentColor"/></svg>'
   },
   {
